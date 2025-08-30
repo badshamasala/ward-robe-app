@@ -1,0 +1,5 @@
+{
+  "baseURL": "https://api-prod.defalcor.com/api/v1",
+  "socketURL": "https://api-prod.defalcor.com",
+  "envS3": "production"
+}

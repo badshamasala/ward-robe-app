@@ -1,0 +1,36 @@
+class RouteName {
+  static const String splashScreen = "SplashScreen";
+  static const String onboardingScreen = "OnboardingScreen";
+  static const String loginScreen = "SignUpScreen";
+  static const String registerScreen = "SignInScreen";
+  static const String styListScreen = "StyListScreen";
+  static const String styListPriceScreen = "StyListPriceScreen";
+  static const String mainScreen = "MainScreen";
+  static const String addClothesScreen = "AddClothesScreen";
+  static const String uploadsCategoryScreen = "UploadsCategoryScreen";
+  static const String favoriteScreen = "FavoriteScreen";
+  static const String allOutFitScreen = "AllOutFitScreen";
+  static const String scheduleOutfit = "ScheduleOutfit";
+  static const String placeCategoryScreen = "PlaceCategoryScreen";
+  static const String wardRodeListScreen = "WardRodeListScreen";
+  static const String wardRodeClotheListScreen = "WardRodeClotheListScreen";
+  static const String addOutfitScheduleScreen = "AddOutfitScheduleScreen";
+  static const String sellItemScreen = "SellItemScreen";
+  static const String settingScreen = "SettingScreen";
+  static const String userProfileScreen = "UserProfileScreen";
+  static const String termsAndConditionScreen = "TermsAndConditionScreen";
+  static const String privacyPolicyScreen = "PrivacyPolicyScreen";
+  static const String aboutUsScreen = "AboutUsScreen";
+  static const String changePasswordScreen = "ChangePasswordScreen";
+  static const String forgetPasswordScreen = "ForgetPasswordScreen";
+  static const String emailVerifyScreen = "EmailOTPVerifyScreen";
+  static const String forgetChangePasswordScreen = "ForgetChangePasswordScreen";
+  static const String editProfileScreen = "EditProfileScreen";
+  static const String orderStylishScreen = "OrderStylishScreen";
+  static const String clientScreen = "ClientScreen";
+  static const String stylistScreen = "StylistScreen";
+  static const String inboxScreen = "inboxScreen";
+  static const String suggestionListScreen = "SuggestionListScreen";
+  static const String couponScreen = "CouponScreen";
+  static const String notificationListScreen = "NotificationListScreen";
+}
